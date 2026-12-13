@@ -1,0 +1,4 @@
+reports/
+target/
+*.tmp
+.DS_Store
